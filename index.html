@@ -9,6 +9,10 @@
   content="Vi håller koll på ert hus i Languedoc när ni inte är där. Regelbunden tillsyn, koordinering av lokala hantverkare, allt på svenska. Från 85 EUR/mån.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://ducomaison.fr">
+<link rel="alternate" hreflang="sv" href="https://ducomaison.fr/">
+<link rel="alternate" hreflang="en" href="https://ducomaison.fr/en/">
+<link rel="alternate" hreflang="fr" href="https://ducomaison.fr/fr/">
+<link rel="alternate" hreflang="x-default" href="https://ducomaison.fr/">
 
 <meta property="og:type" content="website">
 <meta property="og:title" content="Fastighetstillsyn i Languedoc för skandinaviska husägare | Duco Maison">
@@ -160,6 +164,17 @@
     opacity: .75;
   }
   .nav-login:hover { opacity: 1; text-decoration: underline; }
+
+  /* Spraklankar (flaggor), 2026-08-13 pa Davids begaran. Egna URL:er per
+     sprak (/fr/, /en/) istallet for JS-vaxling, battre for SEO -- varje
+     sprak ar en riktig crawl-bar sida for Google. */
+  .lang-switch { display: flex; align-items: center; gap: 8px; }
+  .lang-switch a, .lang-switch .lang-current {
+    font-size: 1.15rem; line-height: 1; text-decoration: none;
+    opacity: .45; filter: grayscale(35%); transition: opacity .15s, filter .15s;
+  }
+  .lang-switch a:hover { opacity: .85; filter: none; }
+  .lang-switch .lang-current { opacity: 1; filter: none; cursor: default; }
 
   /* Hero, split layout with real photo */
   .hero {
@@ -991,6 +1006,11 @@
   <header class="nav">
     <div class="wordmark">Duco <em>Maison</em></div>
     <div class="nav-links">
+      <div class="lang-switch" role="group" aria-label="Språk / Language / Langue">
+        <span class="lang-current" aria-label="Svenska" title="Svenska">🇸🇪</span>
+        <a href="/fr/" aria-label="Français" title="Français">🇫🇷</a>
+        <a href="/en/" aria-label="English" title="English">🇬🇧</a>
+      </div>
       <!-- Kundportalen och chatt-API:t kors i samma EU-hostade Fly-app. -->
       <a class="nav-login" href="https://portal.ducomaison.fr/portal/login.html">Logga in</a>
       <a class="nav-cta" href="#kontakt">Kom igång</a>
