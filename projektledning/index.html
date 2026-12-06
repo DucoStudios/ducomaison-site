@@ -483,6 +483,15 @@
   .step h3 { font-size: .98rem; margin-bottom: 6px; }
   .step p { font-size: .87rem; opacity: .8; margin: 0; }
 
+  .arende { display: grid; grid-template-columns: 1fr minmax(0, 360px); gap: 56px; align-items: center; }
+  .arende ol { list-style: none; margin: 26px 0 0; padding: 0; }
+  .arende li { padding: 16px 0; border-top: 1px solid var(--line); }
+  .arende li strong { display: block; margin-bottom: 4px; }
+  .arende figure { margin: 0; }
+  .arende img { width: 100%; height: auto; display: block; border: 1px solid var(--line); border-radius: 14px; }
+  .arende figcaption { font-size: .82rem; opacity: .75; margin-top: 10px; }
+  @media (max-width: 820px) { .arende { grid-template-columns: 1fr; gap: 32px; } }
+
   /* Generisk framhavd ruta (portal, tidigare aven Airbnb-tillagget som togs bort 2026-09-25) */
   .callout {
     display: grid;
@@ -1133,7 +1142,7 @@
       <div class="usp-card">
         <div class="num">3</div>
         <h3>Byggt för er som bor i huset</h3>
-        <p>Vi riktar oss inte till uthyrningsdrift. Vi finns för er som vill att huset är i toppskick när ni själva kommer dit, med en pålitlig projektledning på plats mellan besöken.</p>
+        <p>Vi sköter inte uthyrning åt er, som städning och gästkontakt. Vi finns för er som vill att huset är i toppskick när ni själva kommer dit, med en pålitlig projektledning på plats mellan besöken.</p>
       </div>
       <div class="usp-card">
         <div class="num">4</div>
@@ -1287,6 +1296,25 @@
         <p>Ni får en kort rapport med bilder efter varje tillsynsbesök.</p>
       </div>
     </div>
+  </div>
+</section>
+
+<section id="kundportal" style="border-top:1px solid var(--line)">
+  <div class="wrap arende">
+    <div>
+      <h2 class="section-title" style="text-align:left">Ett ärende, från fråga till färdigt</h2>
+      <p>Ni ska inte behöva ringa runt på franska hemifrån. Skriv till oss i kundportalen, så tar vi det därifrån.</p>
+      <ol>
+        <li><strong>Ni beskriver vad som behöver göras</strong>Till exempel: ”Kranen i köket droppar, kan det lagas innan vi kommer i maj?”</li>
+        <li><strong>Vi sköter kontakten på plats</strong>Vi pratar med hantverkaren, tar in en offert och förklarar den på svenska.</li>
+        <li><strong>Ni säger ja innan något görs</strong>Offerter och avtal samlas i portalen.</li>
+        <li><strong>Ni följer arbetet hemifrån</strong>Vi lägger in bilder och korta uppdateringar tills jobbet är klart.</li>
+      </ol>
+    </div>
+    <figure>
+      <img loading="lazy" src="/bilder/sajt/kundportal-arende.png" alt="Ett pågående ärende i kundportalen med offert och uppdateringar">
+      <figcaption>Så ser ett ärende ut i portalen. Exemplet är påhittat.</figcaption>
+    </figure>
   </div>
 </section>
 

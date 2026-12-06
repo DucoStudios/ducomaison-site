@@ -261,6 +261,13 @@
   .more-card div { padding: 22px 24px 26px; display: flex; flex-direction: column; gap: 8px; }
   .more-card h3 { margin: 0; }
   .more-card p { margin: 0; }
+  .pris-lista { margin: 36px 0 0; border-top: 1px solid var(--line); }
+  .pris-lista-titel { margin: 44px 0 0; }
+  .pris-rad { display: grid; grid-template-columns: 1fr 1.7fr 180px; gap: 6px 28px; align-items: baseline; padding: 18px 0; border-bottom: 1px solid var(--line); color: inherit; text-decoration: none; }
+  .pris-rad strong { font-size: 1.05rem; }
+  .pris-rad .pris-belopp { font-weight: 700; color: var(--shutter-dark); white-space: nowrap; text-align: right; }
+  a.pris-rad:hover strong { text-decoration: underline; }
+  @media (max-width: 760px) { .pris-rad { grid-template-columns: 1fr; } .pris-rad .pris-belopp { text-align: left; } }
   .more-card .more-link { margin-top: 6px; font-weight: 600; color: var(--shutter-dark); }
 
   header.hero {
@@ -1654,9 +1661,17 @@
       <a class="more-card reveal" href="/projektledning/">
         <img loading="lazy" src="/bilder/sajt/case-jm-efter-nya-luckor.jpg" style="object-position:50% 45%" alt="Nya luckor på ett hus i Languedoc">
         <div><span class="eyebrow">Projektledning</span><h3>Renovering utan att behöva vara på plats</h3>
-          <p>Vi hittar lokala hantverkare, tar in offert, godkänner och följer upp arbetet, och håller er uppdaterade på svenska.</p>
+          <p>Vi hittar lokala hantverkare, tar in offerten, följer upp arbetet och håller er uppdaterade på svenska. Ni godkänner innan något görs.</p>
           <span class="more-link">Läs om projektledning &rarr;</span></div>
       </a>
+    </div>
+    <h3 class="pris-lista-titel" id="alla-priser">Våra priser i korthet</h3>
+    <div class="pris-lista">
+      <a class="pris-rad" href="#pris"><strong>Nya fönsterluckor</strong><span>Per luckpar, arbete exkl. moms. Material offereras separat.</span><span class="pris-belopp">från ca 1 120 EUR</span></a>
+      <a class="pris-rad" href="#pris"><strong>Renoverade fönsterluckor</strong><span>Per luckpar, arbete exkl. moms. Material offereras separat.</span><span class="pris-belopp">från ca 640 EUR</span></a>
+      <a class="pris-rad" href="/projektledning/#tillsyn"><strong>Tillsyn</strong><span>4, 6 eller 8 besök om året, med fotorapport och egen kundportal.</span><span class="pris-belopp">från 1 020 EUR/år</span></a>
+      <a class="pris-rad" href="/projektledning/#pris"><strong>Projektledning</strong><span>Räknas på hantverkarens faktura. Ju större jobb, desto lägre procentsats.</span><span class="pris-belopp">10 till 20 %</span></a>
+      <a class="pris-rad" href="/projektledning/#kontakt"><strong>Första besöket</strong><span>Vi ses vid huset och går igenom vad ni behöver.</span><span class="pris-belopp">Kostnadsfritt</span></a>
     </div>
   </div>
 </section>
