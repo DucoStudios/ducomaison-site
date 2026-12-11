@@ -3,8 +3,8 @@ key: renovera-eller-byta
 title: Renovere eller bytte vindusskodder? Slik vet du hva de franske skoddene dine trenger
 description: Hvordan vet du om vindusskoddene på huset ditt i Frankrike kan renoveres eller må byttes? En svensk snekker i Languedoc går gjennom tegnene, arbeidet og prisen.
 date: 2026-09-27
-image: /bilder/blogg/gammal-fonsterlucka.jpg
-imageAlt: Gammel vindusskodde i tre med flassende maling og rustne beslag
+image: /bilder/sajt/case-jm-fore-graa-luckor.jpg
+imageAlt: Gamle, værbitte skodder i en steininnfatning
 author: David Bergqvist
 ---
 Har du kjøpt hus i Sør-Frankrike, følger det nesten alltid med noen slitne vindusskodder. Malingen flasser, bordene har sprekker, og en skodde lar seg ikke lenger lukke ordentlig. Spørsmålet kommer fort: kan de reddes, eller må de byttes?

@@ -3,8 +3,8 @@ key: renovera-eller-byta
 title: Renovera eller byta fönsterluckor? Så vet du vad dina franska luckor behöver
 description: Hur vet du om dina fönsterluckor i Frankrike går att renovera eller behöver bytas? En svensk snickare i Languedoc går igenom tecknen, arbetet och vad det kostar.
 date: 2026-09-27
-image: /bilder/blogg/gammal-fonsterlucka.jpg
-imageAlt: Gammal fönsterlucka i trä med flagnande färg och rostiga beslag
+image: /bilder/sajt/case-jm-fore-graa-luckor.jpg
+imageAlt: Gamla, väderbitna fönsterluckor i en stenomfattning
 author: David Bergqvist
 ---
 Har du köpt hus i södra Frankrike följer det nästan alltid med ett antal trötta fönsterluckor. Färgen flagnar, bräderna har glipor och någon lucka går inte längre att stänga ordentligt. Frågan blir snart: går de att rädda, eller behöver de bytas?

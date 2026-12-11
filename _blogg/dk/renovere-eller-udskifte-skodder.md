@@ -3,8 +3,8 @@ key: renovera-eller-byta
 title: Renovere eller udskifte skodder? Sådan ved du, hvad dine franske skodder har brug for
 description: Hvordan ved du, om skodderne på dit hus i Frankrig kan renoveres eller skal udskiftes? En svensk tømrer i Languedoc gennemgår tegnene, arbejdet og prisen.
 date: 2026-09-27
-image: /bilder/blogg/gammal-fonsterlucka.jpg
-imageAlt: Gammel træskodde med skallende maling og rustne beslag
+image: /bilder/sajt/case-jm-fore-graa-luckor.jpg
+imageAlt: Gamle, vejrbidte skodder i en stenindfatning
 author: David Bergqvist
 ---
 Har du købt hus i Sydfrankrig, følger der næsten altid nogle trætte skodder med. Malingen skaller af, brædderne har sprækker, og en skodde kan ikke længere lukkes ordentligt. Spørgsmålet melder sig hurtigt: kan de reddes, eller skal de udskiftes?

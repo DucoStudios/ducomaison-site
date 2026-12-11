@@ -3,8 +3,8 @@ key: fonsterluckor-typer
 title: Franske vindusskodder: typer, deler og hva de heter
 description: Volets battants, persiennes, écharpe og pentures. En guide til de vanligste franske vindusskoddene og delene, så du vet hva du snakker om med håndverkeren.
 date: 2026-09-27
-image: /bilder/blogg/nya-luckbrador.jpg
-imageAlt: Nye furubord til en vindusskodde i verkstedet
+image: /bilder/sajt/ljusbla-luckor-pa-balkong.jpg
+imageAlt: Lyseblå skodder på en balkong i Languedoc
 author: David Bergqvist
 ---
 Når man snakker skodder med en fransk håndverker, eller leser et tilbud, dukker det opp en del ord. Her er en liten guide til de vanligste typene og delene.

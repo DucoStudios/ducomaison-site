@@ -3,8 +3,8 @@ key: fonsterluckor-typer
 title: Franska fönsterluckor: typer, delar och vad de heter
 description: Volets battants, persiennes, écharpe och pentures. En guide till de vanligaste franska fönsterluckorna och delarna, så att du vet vad du pratar om med hantverkaren.
 date: 2026-09-27
-image: /bilder/blogg/nya-luckbrador.jpg
-imageAlt: Nya bräder i furu till en fönsterlucka i verkstaden
+image: /bilder/sajt/ljusbla-luckor-pa-balkong.jpg
+imageAlt: Ljusblå fönsterluckor på en balkong i Languedoc
 author: David Bergqvist
 ---
 När man pratar fönsterluckor med en fransk hantverkare, eller läser en offert, dyker det upp en hel del ord. Här är en liten guide till de vanligaste typerna och delarna.
